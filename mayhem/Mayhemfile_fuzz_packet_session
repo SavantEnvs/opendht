@@ -1,0 +1,9 @@
+project: savantenvs/opendht
+target: fuzz-packet-session
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-packet-session/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_packet_session
+    libfuzzer: true
+    timeout: 5

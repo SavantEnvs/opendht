@@ -1,0 +1,9 @@
+project: savantenvs/opendht
+target: fuzz-default-types
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-default-types/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_default_types
+    libfuzzer: true
+    timeout: 5

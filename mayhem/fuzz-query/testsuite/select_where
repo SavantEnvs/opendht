@@ -1,0 +1,1 @@
+SELECT id,value_type WHERE id=42,seq=3

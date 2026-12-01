@@ -1,0 +1,9 @@
+project: savantenvs/opendht
+target: fuzz-load-state
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-load-state/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_load_state
+    libfuzzer: true
+    timeout: 5

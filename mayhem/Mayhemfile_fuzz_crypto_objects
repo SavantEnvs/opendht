@@ -1,0 +1,9 @@
+project: savantenvs/opendht
+target: fuzz-crypto-objects
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-crypto-objects/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_crypto_objects
+    libfuzzer: true
+    timeout: 5

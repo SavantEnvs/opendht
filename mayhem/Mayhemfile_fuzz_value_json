@@ -1,0 +1,9 @@
+project: savantenvs/opendht
+target: fuzz-value-json
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-value-json/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_value_json
+    libfuzzer: true
+    timeout: 5

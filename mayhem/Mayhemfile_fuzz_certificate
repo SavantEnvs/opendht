@@ -1,0 +1,9 @@
+project: savantenvs/opendht
+target: fuzz-certificate
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-certificate/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_certificate
+    libfuzzer: true
+    timeout: 5

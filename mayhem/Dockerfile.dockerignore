@@ -1,0 +1,14 @@
+# Per-Dockerfile ignore for `docker build -f mayhem/Dockerfile .` (takes precedence over the
+# upstream root .dockerignore, which drops .git — the commit image must carry full history).
+.vscode
+.DS_Store
+build
+build-*
+build_*
+install
+vcpkg_installed
+rust/target
+**/__pycache__
+python/dist
+python/*.egg-info
+mayhem/out
